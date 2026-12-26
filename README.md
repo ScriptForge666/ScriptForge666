@@ -1,18 +1,10 @@
-<div align="center">
-
-<a href="https://scriptforge666.github.io/">
-  <img src="https://scriptforge666.github.io/dependency/ScriptForge.png" width="128" style="border-radius:50%" alt="ScriptForge" />
-</a>
-
-<br/>
-
-# ScriptForge
+# ScriptForge666
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ScriptForge666-181717?style=flat-square&logo=github)](https://github.com/Scriptforge666)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Scriptforge-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546377690811209)
-[![Website](https://img.shields.io/badge/Website-www.script--forge.top-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://www.script-forge.top/)
+[![Website](https://img.shields.io/badge/Website-scriptforge666.script--forge.top-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://scriptforge666.script-forge.top/)
 ![Profile Views](https://komarev.com/ghpvc/?username=Scriptforge666&color=blueviolet&style=flat-square&label=Profile+Views)
 ![GitHub followers](https://img.shields.io/github/followers/Scriptforge666?style=flat-square&label=Followers&color=236ad3)
 ![GitHub Repo Stars](https://img.shields.io/github/stars/Scriptforge666?style=flat-square&label=Total+Stars&affiliations=OWNER&color=e3b341)
